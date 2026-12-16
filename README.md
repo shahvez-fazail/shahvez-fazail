@@ -1,6 +1,6 @@
 ### Hi, I'm Shahvez 👋
 
-**AI automation engineer.** I build automations that take repetitive work off small teams: booking and payment flows, CRM updates, lead follow-up, AI voice and WhatsApp agents, and scheduled reports. I also run what I build: 15+ years in Linux, hosting and e-commerce operations.
+**AI automation engineer.** I build automations that take repetitive work off small teams: booking and payment flows, CRM updates, lead follow-up, AI voice and WhatsApp agents, and scheduled reports. I also run what I build: 20+ years in Linux, hosting and e-commerce operations.
 
 - 🌍 Remote, GMT+5, working with UK, EU, US and Middle East clients
 - 💼 Available for contract and retainer work
